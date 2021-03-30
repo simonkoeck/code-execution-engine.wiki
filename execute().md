@@ -4,7 +4,7 @@ Returns the result (stdout) of the executed code. If stderr is not empty, an exc
 
 **_input_**: string – The source code that should be executed.
 
-**_language_**: cee.Language – Pass the language the code is written in, for example `cee.languages.PYTHON3`. [Supported Lanuages](#supported-languages)
+**_language_**: cee.Language – Pass the language the code is written in, for example `cee.languages.PYTHON3`. [Supported Lanuages](https://github.com/simonkoeck/code-execution-engine/wiki/supported-languages)
 
 **_args_**: string[] - Command-Line arguments that are passed to the script
 
