@@ -6,4 +6,4 @@
 
 ### [execute()](https://github.com/simonkoeck/code-execution-engine/wiki/Execute-Function)
 
-### [getSupportedLanugages()](https://github.com/simonkoeck/code-execution-engine/wiki/Get-Supported-Languages-Function)
+### [getSupportedLanugages()](https://github.com/simonkoeck/code-execution-engine/wiki/getSupportedLanguages())
