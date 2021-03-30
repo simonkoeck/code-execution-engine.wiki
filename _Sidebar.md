@@ -9,3 +9,7 @@
 ### [execute()](https://github.com/simonkoeck/code-execution-engine/wiki/execute())
 
 ### [getSupportedLanugages()](https://github.com/simonkoeck/code-execution-engine/wiki/getSupportedLanguages())
+
+## Security
+
+### [Info](https://github.com/simonkoeck/code-execution-engine/wiki/security-info)
