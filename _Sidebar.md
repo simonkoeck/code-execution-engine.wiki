@@ -2,7 +2,7 @@
 
 ### [Home](https://github.com/simonkoeck/code-execution-engine/wiki)
 
-### [Home](https://github.com/simonkoeck/code-execution-engine/wiki/supported-languages)
+### [Supported Languages](https://github.com/simonkoeck/code-execution-engine/wiki/supported-languages)
 
 ## API
 
