@@ -4,6 +4,6 @@
 
 ## API
 
-### [execute()](https://github.com/simonkoeck/code-execution-engine/wiki/Execute-Function)
+### [execute()](https://github.com/simonkoeck/code-execution-engine/wiki/execute())
 
 ### [getSupportedLanugages()](https://github.com/simonkoeck/code-execution-engine/wiki/getSupportedLanguages())
