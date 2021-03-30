@@ -4,4 +4,4 @@
 
 ### API
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;## [execute()](https://github.com/simonkoeck/code-execution-engine/wiki/Execute-Function)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[execute()](https://github.com/simonkoeck/code-execution-engine/wiki/Execute-Function)
